@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="285" viewBox="0 0 430 285" fill="none">
+  <defs>
+    <linearGradient id="zilalBg" x1="0" y1="0" x2="430" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="78%" cy="28%" r="42%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cClip"><rect width="430" height="285" rx="14"/></clipPath>
+    <clipPath id="tClip"><rect x="12" y="12" width="406" height="156" rx="10"/></clipPath>
+  </defs>
+  <style>
+    @keyframes beam { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    @keyframes charge { 0% { stroke-dashoffset: 60; } 100% { stroke-dashoffset: 0; } }
+    .sun { animation: beam 3.2s ease-in-out infinite; }
+    .flow { stroke-dasharray: 8 6; animation: charge 2.4s linear infinite; }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+  <g clip-path="url(#cClip)">
+    <rect width="430" height="285" fill="#0d1117"/>
+    <g clip-path="url(#tClip)">
+      <rect x="12" y="12" width="406" height="156" fill="url(#zilalBg)"/>
+      <rect x="12" y="12" width="406" height="156" fill="url(#sunGlow)" class="sun"/>
+
+      <!-- Solar canopy wireframe -->
+      <path d="M48 118 L155 82 L275 82 L382 118" stroke="#34d399" stroke-width="1.6" opacity="0.65"/>
+      <line x1="88" y1="104" x2="342" y2="104" stroke="#34d399" stroke-width="1" opacity="0.4"/>
+      <line x1="155" y1="82" x2="128" y2="145" stroke="#10b981" stroke-width="1.2" opacity="0.5"/>
+      <line x1="215" y1="82" x2="215" y2="148" stroke="#10b981" stroke-width="1.2" opacity="0.5"/>
+      <line x1="275" y1="82" x2="302" y2="145" stroke="#10b981" stroke-width="1.2" opacity="0.5"/>
+      <!-- Animated energy flow line -->
+      <path d="M60 138 Q 140 120 215 136 T 370 132" stroke="#fbbf24" stroke-width="2.2" fill="none" class="flow"/>
+      <circle cx="332" cy="48" r="14" fill="#fbbf24" opacity="0.88" class="sun"/>
+
+      <!-- Badge -->
+      <rect x="26" y="26" width="112" height="22" rx="6" fill="#065f46" stroke="#34d399" stroke-opacity="0.5"/>
+      <text x="82" y="40" fill="#a7f3d0" font-size="10" font-weight="700" text-anchor="middle" class="mono">DUBAI · SOLAR</text>
+
+      <!-- Center title -->
+      <text x="26" y="84" fill="#ffffff" font-size="26" font-weight="800" letter-spacing="1.5">ZILAL</text>
+      <text x="26" y="102" fill="#a7f3d0" font-size="11" class="mono">AI SOLAR SMART PARKING · EV</text>
+    </g>
+
+    <!-- Bottom info -->
+    <text x="20" y="196" fill="#f0f6fc" font-size="15.5" font-weight="700">Zilal</text>
+    <text x="20" y="218" fill="#8b949e" font-size="12.5">AI solar smart parking infrastructure concept in</text>
+    <text x="20" y="235" fill="#8b949e" font-size="12.5">Dubai — solar canopies, EV charging &amp; analytics.</text>
+
+    <line x1="20" y1="250" x2="410" y2="250" stroke="#21262d" stroke-width="1"/>
+    <circle cx="26" cy="267" r="4.5" fill="#e34c26"/>
+    <text x="38" y="271" fill="#c9d1d9" font-size="11.5">HTML/CSS</text>
+    <text x="118" y="271" fill="#8b949e" font-size="11.5">· GitHub Pages</text>
+    <text x="410" y="271" fill="#34d399" font-size="11.5" font-weight="600" text-anchor="end">Live Site ↗</text>
+  </g>
+  <rect x="0.5" y="0.5" width="429" height="284" rx="14" stroke="#30363d" stroke-width="1"/>
+</svg>
