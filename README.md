@@ -13,13 +13,13 @@
 </div>
 
 <p align="center">
-  <a href="https://nicholas-fernandes.github.io/Zilal/"><img src="./assets/card-zilal.svg" alt="Zilal — AI Solar Smart Parking" width="49%" /></a>
-  <a href="https://nicholas-fernandes.github.io/Volterra/"><img src="./assets/card-volterra.svg" alt="Volterra — Regenerative Energy Farms" width="49%" /></a>
+  <a href="https://nicholas-fernandes.github.io/Zilal/"><img src="./assets/card-zilal.svg" alt="Zilal" width="49%" /></a>
+  <a href="https://nicholas-fernandes.github.io/Volterra/"><img src="./assets/card-volterra.svg" alt="Volterra" width="49%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Nicholas-Fernandes/Hub71-x-OpenAI-Hackathon-MoveMate"><img src="./assets/card-movemate.svg" alt="MoveMate — Hub71 x OpenAI Hackathon" width="49%" /></a>
-  <a href="https://github.com/Nicholas-Fernandes/Oriane-X-Replit-Hackathon-Complianz"><img src="./assets/card-complianz.svg" alt="Complianz — Oriane x Replit Hackathon" width="49%" /></a>
+  <a href="https://github.com/Nicholas-Fernandes/Hub71-x-OpenAI-Hackathon-MoveMate"><img src="./assets/card-movemate.svg" alt="MoveMate — Abu Dhabi AI" width="49%" /></a>
+  <a href="https://github.com/Nicholas-Fernandes/Oriane-X-Replit-Hackathon-Complianz"><img src="./assets/card-complianz.svg" alt="Complianz — UAE Creator AI" width="49%" /></a>
 </p>
 
 ### More Projects

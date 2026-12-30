@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="430" height="285" viewBox="0 0 430 285" fill="none">
   <defs>
-    <linearGradient id="compBg" x1="0" y1="0" x2="430" y2="165" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg" x1="0" y1="0" x2="430" y2="165" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#3b0764"/>
       <stop offset="100%" stop-color="#0f172a"/>
     </linearGradient>
-    <clipPath id="coClip"><rect width="430" height="285" rx="14"/></clipPath>
-    <clipPath id="cotClip"><rect x="12" y="12" width="406" height="156" rx="10"/></clipPath>
+    <clipPath id="cClip"><rect width="430" height="285" rx="14"/></clipPath>
+    <clipPath id="tClip"><rect x="12" y="12" width="406" height="156" rx="10"/></clipPath>
   </defs>
   <style>
     @keyframes scanY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(58px); } }
@@ -15,18 +15,15 @@
     text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
   </style>
-  <g clip-path="url(#coClip)">
+  <g clip-path="url(#cClip)">
     <rect width="430" height="285" fill="#0d1117"/>
-    <g clip-path="url(#cotClip)">
-      <rect x="12" y="12" width="406" height="156" fill="url(#compBg)"/>
-
-      <rect x="26" y="26" width="174" height="22" rx="6" fill="#581c87" stroke="#c084fc" stroke-opacity="0.5"/>
-      <text x="113" y="40" fill="#e9d5ff" font-size="10" font-weight="700" text-anchor="middle" class="mono">ORIANE × REPLIT HACKATHON</text>
-
+    <g clip-path="url(#tClip)">
+      <rect x="12" y="12" width="406" height="156" fill="url(#bg)"/>
+      <rect x="26" y="26" width="197" height="22" rx="6" fill="#581c87" stroke="#c084fc" stroke-opacity="0.5"/>
+      <text x="124.5" y="40" fill="#e9d5ff" font-size="10" font-weight="700" text-anchor="middle" class="mono">ORIANE × REPLIT HACKATHON</text>
+      
       <text x="26" y="84" fill="#ffffff" font-size="24" font-weight="800" letter-spacing="0.8">COMPLAINZ</text>
       <text x="26" y="102" fill="#e9d5ff" font-size="11" class="mono">UAE CREATOR COMPLIANCE AI</text>
-
-      <!-- Animated contract scanner mini-card on right -->
       <rect x="242" y="54" width="156" height="94" rx="8" fill="#130b24" stroke="#7e22ce"/>
       <rect x="256" y="68" width="90" height="7" rx="3.5" fill="#6b21a8"/>
       <rect x="256" y="83" width="124" height="6" rx="3" fill="#4c1d95"/>

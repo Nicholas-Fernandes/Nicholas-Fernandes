@@ -1,0 +1,31 @@
+name: Update Portfolio README
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - projects.json
+      - scripts/generate_portfolio.py
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate animated SVG cards and README
+        run: python3 scripts/generate_portfolio.py
+
+      - name: Commit updated portfolio assets
+        run: |
+          git config user.name "Nicholas Fernandes"
+          git config user.email "76459699+Nicholas-Fernandes@users.noreply.github.com"
+          git add assets README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Regenerate portfolio SVG cards and README"
+            git push
+          fi

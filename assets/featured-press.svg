@@ -24,55 +24,32 @@
   </style>
   <g clip-path="url(#featClip)">
     <rect width="880" height="250" fill="#0d1117"/>
-
-    <!-- Top visual canvas -->
     <g clip-path="url(#bannerClip)">
       <rect x="16" y="16" width="848" height="150" fill="url(#pressGrad)"/>
       <rect x="16" y="16" width="260" height="150" fill="url(#shimmer)" class="shimmerRect"/>
 
-      <!-- Left mock browser window -->
       <g class="float1">
         <rect x="52" y="34" width="490" height="145" rx="10" fill="#ffffff" opacity="0.97"/>
         <circle cx="72" cy="50" r="4" fill="#ef4444"/>
         <circle cx="86" cy="50" r="4" fill="#f59e0b"/>
         <circle cx="100" cy="50" r="4" fill="#22c55e"/>
-        <rect x="122" y="43" width="220" height="14" rx="7" fill="#f1f5f9"/>
+        <rect x="122" y="43" width="230" height="14" rx="7" fill="#f1f5f9"/>
         <text x="132" y="53" fill="#64748b" font-size="9.5" class="mono">nicholas-fernandes.github.io/nf-press</text>
 
         <text x="72" y="84" fill="#0f172a" font-size="16" font-weight="700">Press &amp; Awards Archive</text>
         <text x="72" y="102" fill="#475569" font-size="11.5">Media coverage across Bright Bloom Real Estate, Memmzy Health &amp; CreditSage</text>
-
-        <!-- Outlet pills -->
-        <rect x="72" y="116" width="96" height="24" rx="6" fill="#0f172a"/>
-        <text x="120" y="132" fill="#ffffff" font-size="10.5" font-weight="600" text-anchor="middle">Yahoo Finance</text>
-
-        <rect x="176" y="116" width="66" height="24" rx="6" fill="#1e293b"/>
-        <text x="209" y="132" fill="#ffffff" font-size="10.5" font-weight="600" text-anchor="middle">Forbes</text>
-
-        <rect x="250" y="116" width="88" height="24" rx="6" fill="#1e293b"/>
-        <text x="294" y="132" fill="#ffffff" font-size="10.5" font-weight="600" text-anchor="middle">Realtor.com</text>
-
-        <rect x="346" y="116" width="98" height="24" rx="6" fill="#1e293b"/>
-        <text x="395" y="132" fill="#ffffff" font-size="10.5" font-weight="600" text-anchor="middle">Boston Herald</text>
+        <rect x="72" y="116" width="107" height="24" rx="6" fill="#0f172a"/><text x="125.5" y="132" fill="#ffffff" font-size="10.5" font-weight="600" text-anchor="middle">Yahoo Finance</text><rect x="187" y="116" width="64" height="24" rx="6" fill="#1e293b"/><text x="219.0" y="132" fill="#ffffff" font-size="10.5" font-weight="600" text-anchor="middle">Forbes</text><rect x="259" y="116" width="93" height="24" rx="6" fill="#1e293b"/><text x="305.5" y="132" fill="#ffffff" font-size="10.5" font-weight="600" text-anchor="middle">Realtor.com</text><rect x="360" y="116" width="107" height="24" rx="6" fill="#1e293b"/><text x="413.5" y="132" fill="#ffffff" font-size="10.5" font-weight="600" text-anchor="middle">Boston Herald</text>
       </g>
 
-      <!-- Right stack card -->
       <g class="float2">
         <rect x="572" y="34" width="256" height="114" rx="10" fill="#fff7ed" opacity="0.96"/>
         <text x="592" y="57" fill="#9a3412" font-size="10.5" font-weight="700" letter-spacing="0.6" class="mono">FEATURED ARCHIVE</text>
-        <rect x="592" y="68" width="70" height="22" rx="6" fill="#ffedd5" stroke="#fdba74"/>
-        <text x="627" y="83" fill="#9a3412" font-size="10.5" font-weight="600" text-anchor="middle">HTML/CSS</text>
-        <rect x="669" y="68" width="62" height="22" rx="6" fill="#ffedd5" stroke="#fdba74"/>
-        <text x="700" y="83" fill="#9a3412" font-size="10.5" font-weight="600" text-anchor="middle">PDF.js</text>
-        <rect x="738" y="68" width="72" height="22" rx="6" fill="#ffedd5" stroke="#fdba74"/>
-        <text x="774" y="83" fill="#9a3412" font-size="10.5" font-weight="600" text-anchor="middle">Actions</text>
-
+        <rect x="592" y="68" width="72" height="22" rx="6" fill="#ffedd5" stroke="#fdba74"/><text x="628.0" y="83" fill="#9a3412" font-size="10.5" font-weight="600" text-anchor="middle">HTML/CSS</text><rect x="671" y="68" width="60" height="22" rx="6" fill="#ffedd5" stroke="#fdba74"/><text x="701.0" y="83" fill="#9a3412" font-size="10.5" font-weight="600" text-anchor="middle">PDF.js</text><rect x="738" y="68" width="65" height="22" rx="6" fill="#ffedd5" stroke="#fdba74"/><text x="770.5" y="83" fill="#9a3412" font-size="10.5" font-weight="600" text-anchor="middle">Actions</text>
         <rect x="592" y="102" width="216" height="30" rx="8" fill="#0f172a"/>
         <text x="700" y="121" fill="#ffffff" font-size="12" font-weight="600" text-anchor="middle">Visit Live Archive ↗</text>
       </g>
     </g>
 
-    <!-- Bottom repo metadata strip -->
     <rect x="24" y="182" width="28" height="28" rx="7" fill="#ea580c" opacity="0.2" stroke="#fb923c" stroke-opacity="0.4"/>
     <text x="38" y="201" fill="#fb923c" font-size="14" font-weight="700" text-anchor="middle">P</text>
     <text x="64" y="198" fill="#f0f6fc" font-size="15.5" font-weight="700">nf-press</text>
