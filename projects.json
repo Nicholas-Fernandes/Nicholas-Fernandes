@@ -13,14 +13,14 @@
     "badge_letter": "P",
     "repo_name": "nf-press",
     "tag": "PINNED",
-    "url": "https://github.com/Nicholas-Fernandes/nf-press",
+    "url": "https://nicholas-fernandes.github.io/nf-press/",
     "browser_url": "nicholas-fernandes.github.io/nf-press",
     "banner_title": "Press & Awards Archive",
     "banner_subtitle": "Media coverage across Bright Bloom Real Estate, Memmzy Health & CreditSage",
     "outlets": ["Yahoo Finance", "Forbes", "Realtor.com", "Boston Herald"],
     "stack": ["HTML/CSS", "PDF.js", "Actions"],
     "cta_banner": "Visit Live Archive ↗",
-    "cta_footer": "Open Repo ↗",
+    "cta_footer": "Visit Live Site ↗",
     "description": "Filterable press & awards archive with full-page PDF viewer and automated GitHub Actions ingestion."
   },
   "cards": [

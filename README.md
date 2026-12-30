@@ -7,7 +7,7 @@
 ### Featured Projects
 
 <div align="center">
-  <a href="https://github.com/Nicholas-Fernandes/nf-press">
+  <a href="https://nicholas-fernandes.github.io/nf-press/">
     <img src="./assets/featured-press.svg" alt="nf-press — Press & Awards Archive" width="100%" />
   </a>
 </div>
