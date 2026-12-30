@@ -12,34 +12,15 @@
   </a>
 </div>
 
-<br/>
+<p align="center">
+  <a href="https://nicholas-fernandes.github.io/Zilal/"><img src="./assets/card-zilal.svg" alt="Zilal — AI Solar Smart Parking" width="49%" /></a>
+  <a href="https://nicholas-fernandes.github.io/Volterra/"><img src="./assets/card-volterra.svg" alt="Volterra — Regenerative Energy Farms" width="49%" /></a>
+</p>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://nicholas-fernandes.github.io/Zilal/">
-        <img src="./assets/card-zilal.svg" alt="Zilal — AI Solar Smart Parking" width="100%" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://nicholas-fernandes.github.io/Volterra/">
-        <img src="./assets/card-volterra.svg" alt="Volterra — Regenerative Energy Farms" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Nicholas-Fernandes/Hub71-x-OpenAI-Hackathon-MoveMate">
-        <img src="./assets/card-movemate.svg" alt="MoveMate — Hub71 x OpenAI Hackathon" width="100%" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Nicholas-Fernandes/Oriane-X-Replit-Hackathon-Complianz">
-        <img src="./assets/card-complianz.svg" alt="Complianz — Oriane x Replit Hackathon" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Nicholas-Fernandes/Hub71-x-OpenAI-Hackathon-MoveMate"><img src="./assets/card-movemate.svg" alt="MoveMate — Hub71 x OpenAI Hackathon" width="49%" /></a>
+  <a href="https://github.com/Nicholas-Fernandes/Oriane-X-Replit-Hackathon-Complianz"><img src="./assets/card-complianz.svg" alt="Complianz — Oriane x Replit Hackathon" width="49%" /></a>
+</p>
 
 ### More Projects
 
